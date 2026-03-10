@@ -1,0 +1,19 @@
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: rabbitmq-scaler
+spec:
+  scaleTargetRef:
+    name: rabbitmq-consumer
+
+  minReplicaCount: 1
+  maxReplicaCount: 30
+
+  triggers:
+    - type: rabbitmq
+      metadata:
+        protocol: amqp
+        queueName: hello
+        mode: QueueLength
+        value: "5"
+        host: amqp://guest:guest@rabbitmq:5672/
