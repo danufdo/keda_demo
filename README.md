@@ -1,7 +1,3 @@
-Below is a **GitHub-ready `README.md`** you can place at the root of your repository. It explains the project, architecture, setup, and how to run the demo step-by-step.
-
----
-
 # KEDA RabbitMQ Autoscaling Demo
 
 This project demonstrates **event-driven autoscaling in Kubernetes using KEDA and RabbitMQ**.
